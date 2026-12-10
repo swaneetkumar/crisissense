@@ -1,0 +1,36 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+
+# Testing, coverage & local eval outputs
+/coverage
+/data/eval-progress.json
+/eval-output/
+/eval-results/
+*.eval.json
+*-live-output.json
+
+# Next.js build outputs & Vercel deployment metadata
+/.next/
+/out/
+/build/
+/.vercel
+next-env.d.ts
+*.tsbuildinfo
+
+# Local environment secrets (NEVER commit real keys)
+.env
+.env*.local
+.env.local
+
+# OS, IDE & agent scratch files
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+.vscode/
+.idea/
+.gemini/
+.agent/

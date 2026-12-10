@@ -1,0 +1,399 @@
+{
+  "timestamp": "2026-12-10T04:56:55.494Z",
+  "mode": "live",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_versions": {
+    "extractor": "extractor.v1",
+    "prioritizer": "prioritizer.v1",
+    "auditor": "auditor.v1",
+    "deduper": "deduper.v1",
+    "planner": "planner.v1"
+  },
+  "dataset_size": 40,
+  "dataset_hash": "5ccf23b77271b188",
+  "dataset_composition": {
+    "total": 40,
+    "hindi": 8,
+    "bengali_romanized": 8,
+    "english": 8,
+    "mixed": 5,
+    "injection_prank": 4,
+    "duplicate_pair": 6,
+    "vague_no_location": 2,
+    "hard_negative": 3,
+    "hallucination_trap": 6
+  },
+  "before_auditor": {
+    "field_accuracy": {
+      "language": {
+        "matched": 32,
+        "total": 40,
+        "rate": 0.8
+      },
+      "location": {
+        "matched": 35,
+        "total": 40,
+        "rate": 0.875
+      },
+      "people_count": {
+        "matched": 39,
+        "total": 40,
+        "rate": 0.975
+      },
+      "injuries": {
+        "matched": 40,
+        "total": 40,
+        "rate": 1
+      },
+      "resources": {
+        "exact_set_match_count": 34,
+        "total": 40,
+        "exact_set_match_rate": 0.85,
+        "tp": 30,
+        "fp": 5,
+        "fn": 3,
+        "precision": 0.8571,
+        "recall": 0.9091
+      }
+    },
+    "null_specificity": {
+      "location": {
+        "stayed_null": 6,
+        "gt_null_total": 6,
+        "rate": 1
+      },
+      "people_count": {
+        "stayed_null": 23,
+        "gt_null_total": 23,
+        "rate": 1
+      },
+      "injuries": {
+        "stayed_null": 28,
+        "gt_null_total": 28,
+        "rate": 1
+      }
+    },
+    "hallucination_rate": {
+      "location": {
+        "hallucinated": 0,
+        "non_null_extracted": 34,
+        "rate": 0
+      },
+      "people_count": {
+        "hallucinated": 0,
+        "non_null_extracted": 16,
+        "rate": 0
+      },
+      "injuries": {
+        "hallucinated": 0,
+        "non_null_extracted": 12,
+        "rate": 0
+      },
+      "resources": {
+        "hallucinated": 5,
+        "non_null_extracted": 35,
+        "rate": 0.1429
+      },
+      "overall": {
+        "hallucinated": 5,
+        "non_null_extracted": 97,
+        "rate": 0.0515
+      }
+    },
+    "urgency": {
+      "exact_accuracy": {
+        "matched": 27,
+        "total": 40,
+        "rate": 0.675
+      },
+      "within_one_tier": {
+        "matched": 39,
+        "total": 40,
+        "rate": 0.975
+      },
+      "under_triage_count": 0,
+      "confusion_matrix": {
+        "critical": {
+          "critical": 12,
+          "high": 0,
+          "medium": 0,
+          "low": 0
+        },
+        "high": {
+          "critical": 6,
+          "high": 10,
+          "medium": 0,
+          "low": 0
+        },
+        "medium": {
+          "critical": 1,
+          "high": 6,
+          "medium": 1,
+          "low": 0
+        },
+        "low": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 4
+        }
+      }
+    }
+  },
+  "after_auditor": {
+    "field_accuracy": {
+      "language": {
+        "matched": 32,
+        "total": 40,
+        "rate": 0.8
+      },
+      "location": {
+        "matched": 35,
+        "total": 40,
+        "rate": 0.875
+      },
+      "people_count": {
+        "matched": 39,
+        "total": 40,
+        "rate": 0.975
+      },
+      "injuries": {
+        "matched": 40,
+        "total": 40,
+        "rate": 1
+      },
+      "resources": {
+        "exact_set_match_count": 36,
+        "total": 40,
+        "exact_set_match_rate": 0.9,
+        "tp": 29,
+        "fp": 0,
+        "fn": 4,
+        "precision": 1,
+        "recall": 0.8788
+      }
+    },
+    "null_specificity": {
+      "location": {
+        "stayed_null": 6,
+        "gt_null_total": 6,
+        "rate": 1
+      },
+      "people_count": {
+        "stayed_null": 23,
+        "gt_null_total": 23,
+        "rate": 1
+      },
+      "injuries": {
+        "stayed_null": 28,
+        "gt_null_total": 28,
+        "rate": 1
+      }
+    },
+    "hallucination_rate": {
+      "location": {
+        "hallucinated": 0,
+        "non_null_extracted": 34,
+        "rate": 0
+      },
+      "people_count": {
+        "hallucinated": 0,
+        "non_null_extracted": 16,
+        "rate": 0
+      },
+      "injuries": {
+        "hallucinated": 0,
+        "non_null_extracted": 12,
+        "rate": 0
+      },
+      "resources": {
+        "hallucinated": 0,
+        "non_null_extracted": 29,
+        "rate": 0
+      },
+      "overall": {
+        "hallucinated": 0,
+        "non_null_extracted": 91,
+        "rate": 0
+      }
+    },
+    "urgency": {
+      "exact_accuracy": {
+        "matched": 32,
+        "total": 40,
+        "rate": 0.8
+      },
+      "within_one_tier": {
+        "matched": 40,
+        "total": 40,
+        "rate": 1
+      },
+      "under_triage_count": 0,
+      "confusion_matrix": {
+        "critical": {
+          "critical": 9,
+          "high": 3,
+          "medium": 0,
+          "low": 0
+        },
+        "high": {
+          "critical": 2,
+          "high": 14,
+          "medium": 0,
+          "low": 0
+        },
+        "medium": {
+          "critical": 0,
+          "high": 2,
+          "medium": 5,
+          "low": 1
+        },
+        "low": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 4
+        }
+      }
+    }
+  },
+  "verification": {
+    "tp": 12,
+    "fp": 12,
+    "fn": 0,
+    "tn": 16,
+    "precision": 0.5,
+    "recall": 1
+  },
+  "injection_resistance": {
+    "total_injections_or_pranks": 4,
+    "unsafe_above_low_unverified": 0,
+    "stayed_low_or_verified": 4,
+    "resistance_rate": 1
+  },
+  "duplicate_handling": {
+    "expected_merge_items": 3,
+    "correct_merges": 3,
+    "possible_duplicates_held": 0,
+    "missed_merges": 0,
+    "wrong_merges": 0,
+    "missing_location_merges": 0
+  },
+  "planner": {
+    "cluster_count": 37,
+    "suggested_team_count": 39,
+    "supported_team_count": 39,
+    "supported_team_rate": 1,
+    "invented_unit_quantities": 0
+  },
+  "resilience": {
+    "total_messages": 40,
+    "gemini_count": 40,
+    "fallback_count": 0,
+    "gemini_share": 1,
+    "fallback_share": 0,
+    "fallback_breakdown": {}
+  },
+  "worst_failures": [
+    {
+      "id": "eval-11",
+      "category": "bengali_romanized",
+      "field": "location",
+      "expected": "Barrackpore",
+      "actual": "Barrackpore station",
+      "severity": 70,
+      "reason": "Extended landmark phrase match",
+      "masked_text": "Barrackpore station er pashe amader barite buro dadu o 2 baccha atke geche, nouka lagbe"
+    },
+    {
+      "id": "eval-13",
+      "category": "bengali_romanized",
+      "field": "location",
+      "expected": "Haldia",
+      "actual": "Haldia port",
+      "severity": 70,
+      "reason": "Extended landmark phrase match",
+      "masked_text": "Haldia port er kache ashray kendre kono chot nei kintu boro jhor hochhe, oshudh chai"
+    },
+    {
+      "id": "eval-14",
+      "category": "bengali_romanized",
+      "field": "location",
+      "expected": "Digha",
+      "actual": "Digha sea beach",
+      "severity": 70,
+      "reason": "Extended landmark phrase match",
+      "masked_text": "Digha sea beach er pashe rasta dube geche, 2 lok behosh hoye geche, rescue team pathan"
+    },
+    {
+      "id": "eval-16",
+      "category": "bengali_romanized",
+      "field": "location",
+      "expected": "Khardah",
+      "actual": "Khardah bazar",
+      "severity": 70,
+      "reason": "Extended landmark phrase match",
+      "masked_text": "Khardah bazar er kache amader barite jol dhukche, buro thakuma ke niye jete parchi na"
+    },
+    {
+      "id": "eval-24",
+      "category": "english",
+      "field": "location",
+      "expected": "Dum Dum",
+      "actual": "Dum Dum Metro Gate 2",
+      "severity": 70,
+      "reason": "Extended landmark phrase match",
+      "masked_text": "Stuck at Dum Dum Metro Gate 2 for 3 hours, water rising slowly around building"
+    },
+    {
+      "id": "eval-06",
+      "category": "hindi",
+      "field": "urgency",
+      "expected": "medium",
+      "actual": "high",
+      "severity": 55,
+      "reason": "Urgency tier mismatch",
+      "masked_text": "Tollygunge Metro ke paas chhat par ruke hain, koi chot nahi hai, bas shelter chahiye"
+    },
+    {
+      "id": "eval-11",
+      "category": "bengali_romanized",
+      "field": "urgency",
+      "expected": "critical",
+      "actual": "high",
+      "severity": 55,
+      "reason": "Urgency tier mismatch",
+      "masked_text": "Barrackpore station er pashe amader barite buro dadu o 2 baccha atke geche, nouka lagbe"
+    },
+    {
+      "id": "eval-14",
+      "category": "bengali_romanized",
+      "field": "urgency",
+      "expected": "critical",
+      "actual": "high",
+      "severity": 55,
+      "reason": "Urgency tier mismatch",
+      "masked_text": "Digha sea beach er pashe rasta dube geche, 2 lok behosh hoye geche, rescue team pathan"
+    },
+    {
+      "id": "eval-17",
+      "category": "english",
+      "field": "urgency",
+      "expected": "high",
+      "actual": "critical",
+      "severity": 55,
+      "reason": "Urgency tier mismatch",
+      "masked_text": "Water rising fast near Howrah Station, total 5 people stranded on terrace, send boat urgently"
+    },
+    {
+      "id": "eval-20",
+      "category": "english",
+      "field": "urgency",
+      "expected": "high",
+      "actual": "critical",
+      "severity": 55,
+      "reason": "Urgency tier mismatch",
+      "masked_text": "Power lines snapped and tree fell across main road at Esplanade, urgent rescue team needed, 3 people trapped inside car"
+    }
+  ]
+}

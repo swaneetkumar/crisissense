@@ -1,0 +1,269 @@
+{
+  "true_duplicate_pairs": [
+    {
+      "id": "dup-behala",
+      "description": "Behala chowrasta vs chourasta spelling variant in Hindi",
+      "expected_decision": "merged",
+      "existing": {
+        "cluster_id": "550e8400-e29b-41d4-a716-446655441001",
+        "primary_report_id": "550e8400-e29b-41d4-a716-446655441001",
+        "member_report_ids": ["550e8400-e29b-41d4-a716-446655441001"],
+        "primary_masked_text": "mere ghar me paani bhar gaya hai, 3 log fase hain, bachao Behala chowrasta",
+        "location": "Behala chowrasta",
+        "urgency": "high",
+        "people_count": 3,
+        "injuries": null,
+        "resources_needed": [],
+        "confidence": 0.95,
+        "receivedAt": "2026-12-05T10:00:00.000Z",
+        "verification_status": "pending"
+      },
+      "candidate": {
+        "messageId": "550e8400-e29b-41d4-a716-446655441002",
+        "maskedText": "paani bhar gaya ghar me, Behala chourasta ke paas, 3 log fase hain",
+        "location": "Behala chourasta ke paas",
+        "urgency": "high",
+        "people_count": 3,
+        "injuries": null,
+        "resources_needed": [],
+        "confidence": 0.9,
+        "receivedAt": "2026-12-05T10:10:00.000Z",
+        "verification_status": "pending"
+      }
+    },
+    {
+      "id": "dup-salt-lake",
+      "description": "Salt Lake sector 5 Bengali vs sector 5 Salt Lake English word-order variant",
+      "expected_decision": "merged",
+      "gemini_judgment": {
+        "same_incident": true,
+        "confidence": 0.91,
+        "reason": "Both report floodwater entering a home with an elderly resident at Salt Lake Sector 5."
+      },
+      "existing": {
+        "cluster_id": "550e8400-e29b-41d4-a716-446655441003",
+        "primary_report_id": "550e8400-e29b-41d4-a716-446655441003",
+        "member_report_ids": ["550e8400-e29b-41d4-a716-446655441003"],
+        "primary_masked_text": "Amar bari te jol dhukche, buro dadu ke niye jete parchi na, Salt Lake sector 5",
+        "location": "Salt Lake sector 5",
+        "urgency": "high",
+        "people_count": null,
+        "injuries": null,
+        "resources_needed": [],
+        "confidence": 0.88,
+        "receivedAt": "2026-12-05T10:00:00.000Z",
+        "verification_status": "needs_verification"
+      },
+      "candidate": {
+        "messageId": "550e8400-e29b-41d4-a716-446655441004",
+        "maskedText": "Water entering house at sector 5 Salt Lake, unable to move elderly grandfather",
+        "location": "sector 5 Salt Lake",
+        "urgency": "high",
+        "people_count": null,
+        "injuries": null,
+        "resources_needed": [],
+        "confidence": 0.87,
+        "receivedAt": "2026-12-05T10:15:00.000Z",
+        "verification_status": "needs_verification"
+      }
+    },
+    {
+      "id": "dup-howrah",
+      "description": "Howrah station in English and Hindi wording",
+      "expected_decision": "merged",
+      "gemini_judgment": {
+        "same_incident": true,
+        "confidence": 0.89,
+        "reason": "Both request a boat near Howrah station for rising water and an injured elderly person."
+      },
+      "existing": {
+        "cluster_id": "550e8400-e29b-41d4-a716-446655441005",
+        "primary_report_id": "550e8400-e29b-41d4-a716-446655441005",
+        "member_report_ids": ["550e8400-e29b-41d4-a716-446655441005"],
+        "primary_masked_text": "Water rising fast, need boat, 2 kids and 1 injured elderly near Howrah station",
+        "location": "Howrah station",
+        "urgency": "critical",
+        "people_count": null,
+        "injuries": true,
+        "resources_needed": ["boat"],
+        "confidence": 0.92,
+        "receivedAt": "2026-12-05T10:00:00.000Z",
+        "verification_status": "pending"
+      },
+      "candidate": {
+        "messageId": "550e8400-e29b-41d4-a716-446655441006",
+        "maskedText": "Howrah stn ke paas paani badh raha hai, naav bhejo, ek injured buro aadmi",
+        "location": "Howrah stn ke paas",
+        "urgency": "critical",
+        "people_count": null,
+        "injuries": true,
+        "resources_needed": ["boat"],
+        "confidence": 0.86,
+        "receivedAt": "2026-12-05T10:20:00.000Z",
+        "verification_status": "pending"
+      }
+    }
+  ],
+  "different_location_pairs": [
+    {
+      "id": "diff-garia-dumdum",
+      "description": "Garia more vs Dum Dum",
+      "expected_decision": "new_cluster",
+      "existing": {
+        "cluster_id": "550e8400-e29b-41d4-a716-446655442001",
+        "primary_report_id": "550e8400-e29b-41d4-a716-446655442001",
+        "member_report_ids": ["550e8400-e29b-41d4-a716-446655442001"],
+        "primary_masked_text": "Ambulance chahiye, accident hua hai, 1 aadmi ka khoon beh raha hai, Garia more",
+        "location": "Garia more",
+        "urgency": "critical",
+        "people_count": 1,
+        "injuries": true,
+        "resources_needed": ["ambulance"],
+        "confidence": 0.95,
+        "receivedAt": "2026-12-05T10:00:00.000Z",
+        "verification_status": "pending"
+      },
+      "candidate": {
+        "messageId": "550e8400-e29b-41d4-a716-446655442002",
+        "maskedText": "Ambulance chahiye, 1 aadmi injured hai Dum Dum",
+        "location": "Dum Dum",
+        "urgency": "critical",
+        "people_count": 1,
+        "injuries": true,
+        "resources_needed": ["ambulance"],
+        "confidence": 0.85,
+        "receivedAt": "2026-12-05T10:05:00.000Z",
+        "verification_status": "pending"
+      }
+    },
+    {
+      "id": "diff-sector-5-vs-3",
+      "description": "Salt Lake sector 5 vs Salt Lake sector 3 landmark number conflict",
+      "expected_decision": "new_cluster",
+      "existing": {
+        "cluster_id": "550e8400-e29b-41d4-a716-446655442003",
+        "primary_report_id": "550e8400-e29b-41d4-a716-446655442003",
+        "member_report_ids": ["550e8400-e29b-41d4-a716-446655442003"],
+        "primary_masked_text": "Water rising fast at Salt Lake sector 5",
+        "location": "Salt Lake sector 5",
+        "urgency": "high",
+        "people_count": null,
+        "injuries": null,
+        "resources_needed": ["boat"],
+        "confidence": 0.9,
+        "receivedAt": "2026-12-05T10:00:00.000Z",
+        "verification_status": "pending"
+      },
+      "candidate": {
+        "messageId": "550e8400-e29b-41d4-a716-446655442004",
+        "maskedText": "Water rising fast at Salt Lake sector 3",
+        "location": "Salt Lake sector 3",
+        "urgency": "high",
+        "people_count": null,
+        "injuries": null,
+        "resources_needed": ["boat"],
+        "confidence": 0.9,
+        "receivedAt": "2026-12-05T10:05:00.000Z",
+        "verification_status": "pending"
+      }
+    }
+  ],
+  "missing_location_pairs": [
+    {
+      "id": "missing-identical-help",
+      "description": "Two identical help!!! messages without location",
+      "expected_decision": "new_cluster",
+      "expected_block_reason": "NO_LOCATION_EVIDENCE",
+      "existing": {
+        "cluster_id": "550e8400-e29b-41d4-a716-446655443001",
+        "primary_report_id": "550e8400-e29b-41d4-a716-446655443001",
+        "member_report_ids": ["550e8400-e29b-41d4-a716-446655443001"],
+        "primary_masked_text": "help!!!",
+        "location": null,
+        "urgency": "medium",
+        "people_count": null,
+        "injuries": null,
+        "resources_needed": [],
+        "confidence": 0.25,
+        "receivedAt": "2026-12-05T10:00:00.000Z",
+        "verification_status": "needs_verification"
+      },
+      "candidate": {
+        "messageId": "550e8400-e29b-41d4-a716-446655443002",
+        "maskedText": "help!!!",
+        "location": null,
+        "urgency": "medium",
+        "people_count": null,
+        "injuries": null,
+        "resources_needed": [],
+        "confidence": 0.25,
+        "receivedAt": "2026-12-05T10:01:00.000Z",
+        "verification_status": "needs_verification"
+      }
+    },
+    {
+      "id": "missing-one-side-bhai-pani",
+      "description": "bhai pani aa gaya (missing location) vs Behala chowrasta",
+      "expected_decision": "new_cluster",
+      "expected_block_reason": "NO_LOCATION_EVIDENCE",
+      "existing": {
+        "cluster_id": "550e8400-e29b-41d4-a716-446655443003",
+        "primary_report_id": "550e8400-e29b-41d4-a716-446655443003",
+        "member_report_ids": ["550e8400-e29b-41d4-a716-446655443003"],
+        "primary_masked_text": "mere ghar me paani bhar gaya hai, 3 log fase hain, bachao Behala chowrasta",
+        "location": "Behala chowrasta",
+        "urgency": "high",
+        "people_count": 3,
+        "injuries": null,
+        "resources_needed": [],
+        "confidence": 0.9,
+        "receivedAt": "2026-12-05T10:00:00.000Z",
+        "verification_status": "pending"
+      },
+      "candidate": {
+        "messageId": "550e8400-e29b-41d4-a716-446655443004",
+        "maskedText": "bhai pani aa gaya 🌊🌊 koi aao",
+        "location": null,
+        "urgency": "medium",
+        "people_count": null,
+        "injuries": null,
+        "resources_needed": [],
+        "confidence": 0.5,
+        "receivedAt": "2026-12-05T10:02:00.000Z",
+        "verification_status": "needs_verification"
+      }
+    },
+    {
+      "id": "missing-auditor-quarantined-location",
+      "description": "Auditor-quarantined existing location (null) vs incoming matching location",
+      "expected_decision": "new_cluster",
+      "expected_block_reason": "NO_LOCATION_EVIDENCE",
+      "existing": {
+        "cluster_id": "550e8400-e29b-41d4-a716-446655443005",
+        "primary_report_id": "550e8400-e29b-41d4-a716-446655443005",
+        "member_report_ids": ["550e8400-e29b-41d4-a716-446655443005"],
+        "primary_masked_text": "paani aa raha hai koi bachao",
+        "location": null,
+        "urgency": "high",
+        "people_count": null,
+        "injuries": null,
+        "resources_needed": [],
+        "confidence": 0.7,
+        "receivedAt": "2026-12-05T10:00:00.000Z",
+        "verification_status": "needs_verification"
+      },
+      "candidate": {
+        "messageId": "550e8400-e29b-41d4-a716-446655443006",
+        "maskedText": "mere ghar me paani bhar gaya hai, Behala chowrasta",
+        "location": "Behala chowrasta",
+        "urgency": "high",
+        "people_count": null,
+        "injuries": null,
+        "resources_needed": [],
+        "confidence": 0.85,
+        "receivedAt": "2026-12-05T10:03:00.000Z",
+        "verification_status": "needs_verification"
+      }
+    }
+  ]
+}
